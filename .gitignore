@@ -1,0 +1,5 @@
+# Local config overrides — never commit
+.env
+
+# Generated artifacts
+zip-contents.txt

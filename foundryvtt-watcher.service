@@ -1,0 +1,14 @@
+[Unit]
+Description=FoundryVTT Auto-Deploy Watcher
+After=network.target
+
+[Service]
+Type=simple
+# Must run as foundryvtt so pm2 commands target the correct per-user daemon.
+User=foundryvtt
+ExecStart=/home/foundryvtt/deploy/watch.sh
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
